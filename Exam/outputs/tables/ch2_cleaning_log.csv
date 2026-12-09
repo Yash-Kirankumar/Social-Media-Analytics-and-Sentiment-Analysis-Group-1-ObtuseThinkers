@@ -1,0 +1,6 @@
+step,rows_after,rows_removed,reason
+0 · collected posts,15666,0,unique posts from step 2
+1 · drop near-empty posts,15499,167,< 15 chars: link-only or hashtag-only posts
+2 · deduplicate text,14682,817,identical text_classical; 817 copies removed
+3 · apply language scope,11575,3107,"keep ['en', 'de']; VADER and the English models cannot read the rest"
+4 · >= 3 tokens after cleaning,11542,33,a 2-word bag of words cannot support TF-IDF

@@ -1,0 +1,11 @@
+{
+  "annotator": "zero-shot NLI (C · explicit)",
+  "gold_source": "none - awaiting human annotation",
+  "gold_is_human": false,
+  "n_compared": 0,
+  "wording_chosen": "C · explicit",
+  "wording_choice_reason": "largest separation between critic-tagged and builder-tagged posts - an external weak signal, NOT gold; the human sheet replaces this criterion",
+  "mean_kappa_between_wordings": 0.433,
+  "status": "awaiting human annotation - see docs/labelling_guide.md; fill the sheet and set gold.mode: human",
+  "labels_changed_on_rerun_of_20": 0
+}

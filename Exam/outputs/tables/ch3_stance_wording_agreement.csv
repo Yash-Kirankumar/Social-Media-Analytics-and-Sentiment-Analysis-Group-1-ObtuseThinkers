@@ -1,0 +1,11 @@
+wording_a,wording_b,cohens_kappa,observed_agreement
+A · plain,B · supports,0.770,0.940
+A · plain,C · explicit,0.639,0.884
+A · plain,D · sentence,0.449,0.772
+A · plain,E · verb,0.179,0.448
+B · supports,C · explicit,0.558,0.872
+B · supports,D · sentence,0.373,0.756
+B · supports,E · verb,0.155,0.432
+C · explicit,D · sentence,0.555,0.812
+C · explicit,E · verb,0.243,0.492
+D · sentence,E · verb,0.412,0.608

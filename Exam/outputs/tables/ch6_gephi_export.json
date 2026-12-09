@@ -1,0 +1,27 @@
+{
+  "gexf_full": "outputs/gephi/network_full.gexf",
+  "gexf_figure": "outputs/gephi/network_figure.gexf",
+  "node_attributes_stored": [
+    "community",
+    "community_name",
+    "in_degree",
+    "out_degree",
+    "degree_unw",
+    "betweenness",
+    "closeness",
+    "pagerank",
+    "cross_community_ties",
+    "n_posts",
+    "is_bot",
+    "main_language",
+    "dominant_sentiment"
+  ],
+  "figure_filter": "giant component, degree >= 2, top 600 by degree",
+  "figure_nodes": 474,
+  "figure_edges": 752,
+  "layout": "networkx spring_layout, seed 42, 320 iterations, edge weights used",
+  "svg_files": [
+    "outputs/figures/ch6_network_communities.svg",
+    "outputs/figures/ch6_network_stance.svg"
+  ]
+}

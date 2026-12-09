@@ -1,0 +1,8 @@
+setting,gold_source,relation_to_gold,macro_f1,ci_low,ci_high,accuracy,kappa,f1_negative,f1_neutral,f1_positive,text_column,features,vocab,train_labels,seconds
+0 · majority class,draft (NOT human) - consensus of 4 annotators,independent,0.196,0.175,0.215,0.416,0.000,0.000,0.588,0.000,-,-,,0,0.000
+1 · VADER (lexicon),draft (NOT human) - consensus of 4 annotators,VOTES on the gold label - score is an upper bound,0.802,0.751,0.851,0.800,0.703,0.855,0.739,0.812,text_transformer,lexicon + 5 rules,7500.000,0,0.400
+2 · LR · unigrams,draft (NOT human) - consensus of 4 annotators,trained on labels from the same rule - indirect,0.585,0.524,0.649,0.584,0.371,0.663,0.533,0.559,text_classical,"TF-IDF (1,1)",17642.000,11292,1.000
+3 · LR · uni + bigrams,draft (NOT human) - consensus of 4 annotators,trained on labels from the same rule - indirect,0.588,0.525,0.650,0.588,0.377,0.659,0.554,0.551,text_classical,"TF-IDF (1, 2), min_df=2",40883.000,11292,1.600
+"4 · LR · uni + bigrams, DEFAULT stop-words",draft (NOT human) - consensus of 4 annotators,trained on labels from the same rule - indirect,0.606,0.541,0.668,0.604,0.399,0.658,0.570,0.590,text_classical,"TF-IDF (1,2), sklearn stop-words",42539.000,11292,1.600
+"5 · RoBERTa (English, pretrained)",draft (NOT human) - consensus of 4 annotators,VOTES on the gold label - score is an upper bound,0.624,0.556,0.681,0.644,0.430,0.682,0.672,0.520,text_transformer,124M-tweet pretraining,50265.000,0,161.300
+"6 · XLM-R (multilingual, pretrained)",draft (NOT human) - consensus of 4 annotators,VOTES on the gold label - score is an upper bound,0.542,0.479,0.606,0.560,0.305,0.662,0.559,0.404,text_transformer,multilingual tweets,250002.000,0,210.000

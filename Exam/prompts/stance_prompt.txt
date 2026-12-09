@@ -1,0 +1,27 @@
+# Role and task
+You label public social media posts for their STANCE towards generative AI.
+You are labelling for a university research project. Answer with a label only.
+
+# Label definitions
+favour  = the author supports, defends, promotes or recommends generative AI
+against = the author opposes, criticises or warns against generative AI as such
+none    = no position on generative AI, off-topic, pure news, or the post is
+          only about one company or one product rather than the technology
+
+# Rules
+Judge the position on generative AI, not the mood of the post.
+Sarcasm counts as the opposite of the literal words.
+Criticism of a single company is not automatically "against" generative AI.
+A post advertising an AI product is "favour".
+If unsure, answer none.
+
+# Examples
+"Finally shipped my first fine-tune, this stuff is magic" -> favour
+"Great, another model trained on stolen art. Just perfect." -> against
+"OpenAI announces pricing changes for its API" -> none
+"I'm scared of where this goes, but the research is important" -> favour
+
+# Output
+Return JSON only: {"label": "favour|against|none", "reason": "<max 10 words>"}
+
+Post: "{post}"

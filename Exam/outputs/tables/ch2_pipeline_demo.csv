@@ -1,0 +1,9 @@
+step,text after the step,VADER,drift vs raw
+0 · raw post,Another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,-0.590,0.000
+1 · remove URLs,Another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,-0.590,0.000
+2 · remove mentions,Another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,-0.590,0.000
+3 · remove hashtags,Another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,-0.034,0.556
+4 · remove emojis,Another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,0.396,0.986
+5 · lowercase,another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,0.396,0.986
+6 · remove punctuation,another reason why i do not trust these very rich ai companies cause you can see all these people who were mos,0.396,0.986
+7 · default stop-words,reason trust rich ai companies cause people likely loyal customers fool ht,0.796,1.386

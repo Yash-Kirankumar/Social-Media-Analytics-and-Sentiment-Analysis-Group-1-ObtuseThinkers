@@ -1,0 +1,57 @@
+{
+  "collected_at_utc": "2026-12-01T22:45:13.271447+00:00",
+  "instance": "https://mastodon.social",
+  "endpoints": [
+    "/api/v1/timelines/tag/:tag",
+    "/api/v1/statuses/:id/context"
+  ],
+  "authentication": "none (public endpoints)",
+  "hashtags": [
+    "ai",
+    "artificialintelligence",
+    "generativeai",
+    "genai",
+    "chatgpt",
+    "llm",
+    "openai",
+    "aiart",
+    "aislop",
+    "machinelearning"
+  ],
+  "pages_per_tag": 45,
+  "statuses_per_page": 40,
+  "context_call_budget": 900,
+  "statuses_written": 20326,
+  "per_tag_timeline_counts": {
+    "ai": 1780,
+    "artificialintelligence": 1625,
+    "generativeai": 1743,
+    "genai": 1538,
+    "chatgpt": 1726,
+    "llm": 1611,
+    "openai": 1413,
+    "aiart": 1683,
+    "aislop": 1647,
+    "machinelearning": 1620
+  },
+  "context_statuses_added": 3940,
+  "runtime_seconds": 2498.9,
+  "ethics": {
+    "public_only": true,
+    "sensitive_flagged_dropped": true,
+    "pseudonymisation": "salted SHA-256, 8 hex chars, salt not in repo",
+    "fields_deliberately_not_stored": [
+      "display_name",
+      "username",
+      "acct",
+      "avatar",
+      "header",
+      "profile note/bio",
+      "profile fields",
+      "status URL",
+      "status URI",
+      "raw content HTML",
+      "full link paths (domain kept, path dropped)"
+    ]
+  }
+}

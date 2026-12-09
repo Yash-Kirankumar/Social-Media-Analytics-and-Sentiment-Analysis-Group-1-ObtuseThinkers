@@ -1,0 +1,18 @@
+{
+  "gold_source": "draft (NOT human) - consensus of 4 annotators",
+  "gold_is_human": false,
+  "n_test": 250,
+  "n_train_silver": 11292,
+  "majority_class": "neutral",
+  "best_setting": "4 · LR · uni + bigrams, DEFAULT stop-words",
+  "best_macro_f1": 0.6061043835738862,
+  "highest_macro_f1_any_setting": 0.8020344959024204,
+  "highest_scoring_setting_any": "1 · VADER (lexicon)",
+  "negation_cost": 0.01835324148793549,
+  "vader_macro_f1": 0.8020344959024204,
+  "negation_cost_within_noise": true,
+  "annotator_kappa_within_family": 0.602,
+  "annotator_kappa_across_families": 0.24,
+  "ranking_is_provisional": true,
+  "models_changing_rank_between_label_rules": 6
+}

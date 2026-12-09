@@ -1,0 +1,37 @@
+class,direction,feature,weight
+negative,pushes toward,problem,3.523
+negative,pushes toward,wrong,3.306
+negative,pushes toward,no,3.286
+negative,pushes toward,bad,2.953
+negative,pushes toward,risk,2.587
+negative,pushes toward,attack,2.397
+negative,pushes toward,shit,2.329
+negative,pushes toward,threat,2.212
+negative,pushes toward,fucking,2.206
+negative,pushes toward,worse,2.196
+negative,pushes toward,lost,2.189
+negative,pushes toward,block,2.104
+neutral,pushes toward,urltoken,3.143
+neutral,pushes toward,not,1.218
+neutral,pushes toward,ai art,1.117
+neutral,pushes toward,does not,1.100
+neutral,pushes toward,ki,0.996
+neutral,pushes toward,tech generative,0.994
+neutral,pushes toward,reported,0.962
+neutral,pushes toward,fall ai,0.951
+neutral,pushes toward,2026 urltoken,0.941
+neutral,pushes toward,ia,0.938
+neutral,pushes toward,compliance,0.922
+neutral,pushes toward,second,0.919
+positive,pushes toward,free,4.384
+positive,pushes toward,best,3.806
+positive,pushes toward,good,3.185
+positive,pushes toward,better,2.992
+positive,pushes toward,help,2.971
+positive,pushes toward,great,2.761
+positive,pushes toward,interesting,2.685
+positive,pushes toward,thanks,2.568
+positive,pushes toward,support,2.326
+positive,pushes toward,love,2.149
+positive,pushes toward,thank,2.109
+positive,pushes toward,like,2.019

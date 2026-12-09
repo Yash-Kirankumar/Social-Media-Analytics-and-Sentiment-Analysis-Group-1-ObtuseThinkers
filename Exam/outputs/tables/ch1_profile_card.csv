@@ -1,0 +1,16 @@
+Field,Finding
+Dataset & source,"Mastodon (https://mastodon.social), public hashtag timelines + reply trees; 10 hashtags"
+Licence / terms,"Public API, no authentication, AGPL platform; public posts only"
+Size (posts x columns),"15,666 x 29"
+Accounts,"3,920"
+Time range (UTC),2026-11-01 22:38 -> 2026-12-01 22:27  (30.0 days)
+Missing values (top 2),parent_user_id 12685 (by design) · parent_post_id 12648 (by design)
+Duplicates,"1,266 rows in 382 groups; 278 groups come from one account (bot/campaign)"
+Languages,en 68.1% · de 8.8% · ja 8.3% · fr 3.0% · ru 1.7%
+Median text length,221 characters / 29 words
+Engagement,"median 0, top 1% of posts hold 50% of it"
+Automation,23.5% of posts from bot-flagged accounts
+Network,"2,710 weighted edges between 3,920 accounts"
+One ethics risk,"Public != free to use. Posts are personal data (GDPR). Mitigation: salted pseudonyms, no handles/avatars/bios stored, aggregates only."
+One bias risk,Platform + API bias: one instance's federated view of ten hashtags over 30.0 days. Mastodon users are not 'the public'.
+Research question,"What do people on Mastodon say about generative AI, how do they feel, which communities form, and how far do their posts spread?"

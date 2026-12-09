@@ -1,0 +1,11 @@
+hashtag,posts_in_window,oldest_post_utc,days_reached_back,coverage
+aiart,1648,2026-11-01 23:36,30.000,complete
+aislop,639,2026-11-01 23:30,30.000,complete
+chatgpt,1481,2026-11-01 22:55,30.000,complete
+generativeai,781,2026-11-01 22:59,30.000,complete
+genai,592,2026-11-01 23:50,29.900,complete
+machinelearning,1547,2026-11-02 00:10,29.900,complete
+openai,1412,2026-11-02 11:32,29.500,truncated (paging budget reached)
+artificialintelligence,1625,2026-11-20 16:57,11.200,truncated (paging budget reached)
+llm,1611,2026-11-20 20:34,11.100,truncated (paging budget reached)
+ai,1780,2026-11-29 20:17,2.100,truncated (paging budget reached)

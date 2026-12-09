@@ -1,0 +1,47 @@
+{
+  "nodes": 2102,
+  "directed_edges": 2551,
+  "interaction_events": 3544,
+  "reply_edges": 1901,
+  "mention_edges": 763,
+  "density_directed": 0.0005776325984953022,
+  "avg_degree": 2.0409134157944813,
+  "components": 313,
+  "giant_component_nodes": 995,
+  "giant_component_share": 0.47335870599429114,
+  "avg_clustering_undirected": 0.16685898641033736,
+  "reciprocity": 0.3183065464523716,
+  "diameter_giant": 25,
+  "avg_shortest_path_giant": 8.035960486537315,
+  "edges_if_min_weight_2": 583,
+  "nodes_if_min_weight_2": 687,
+  "bfs_layers_from_top_hub": [
+    1,
+    33,
+    10,
+    51,
+    14,
+    87
+  ],
+  "node_classification_accuracy": 0.418,
+  "bots_removed_nodes": 14,
+  "nodes_without_bots": 992,
+  "edges_without_bots": 1263,
+  "modularity_without_bots": 0.9172,
+  "modularity_main": 0.918,
+  "modularity_note": "Q is high partly because a reply/mention graph is sparse and tree-like (2.04 average degree, 629 true bridges). High Q here means separate conversations, not necessarily separate social groups.",
+  "communities_main": 33,
+  "cross_community_tie_share": 0.0511,
+  "time_window_utc": [
+    "2026-11-01 22:38:49+00:00",
+    "2026-12-01 22:27:11+00:00"
+  ],
+  "limitations": [
+    "One instance's federated view of ten hashtags - not all of Mastodon, and certainly not 'the public'.",
+    "A reply/mention tie is an INTERACTION, not a friendship or a follow. We never collected the follower graph.",
+    "One snapshot cannot separate selection (similar people connect) from influence (connected people become similar) - Chapter 4 slide 38.",
+    "Betweenness and closeness are computed on the giant component only; nodes outside it have no defined distance.",
+    "Bot-flagged accounts are kept but reported separately; the flag is self-declared on Mastodon, so it under-counts automation."
+  ],
+  "privacy": "All node ids are salted pseudonyms. No handle, display name, avatar or post URL exists anywhere in the outputs. No sensitive attribute (GDPR Art. 9) is inferred or stored. Figures label only the handful of accounts discussed in the report, and label them by pseudonym."
+}

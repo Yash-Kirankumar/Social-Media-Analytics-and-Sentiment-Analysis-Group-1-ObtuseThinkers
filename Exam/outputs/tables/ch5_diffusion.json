@@ -1,0 +1,202 @@
+{
+  "cascades_found": 401,
+  "truncated_replies": 356,
+  "largest_cascade_size": 47,
+  "median_half_life_hours": 0.92,
+  "shape_counts": {
+    "viral": 229,
+    "mixed": 119,
+    "broadcast": 53
+  },
+  "spearman_size_vs_virality": 0.96,
+  "spearman_size_vs_breadth_depth": -0.084,
+  "sim_nodes": 995,
+  "sim_edges": 1273,
+  "runs_per_setting": 2000,
+  "seed_sets": {
+    "degree": [
+      "u4fcd2204",
+      "u5e6d228b",
+      "u7760b9ee"
+    ],
+    "pagerank": [
+      "u7760b9ee",
+      "u4fcd2204",
+      "ua1805019"
+    ],
+    "betweenness": [
+      "u4fcd2204",
+      "u20a6770e",
+      "uf4a1e493"
+    ],
+    "community": [
+      "u4fcd2204",
+      "u5e6d228b",
+      "uedde054b"
+    ]
+  },
+  "informed_vs_random_gain_pct": {
+    "0.05": 215.3,
+    "0.1": 340.9,
+    "0.2": 330.2,
+    "0.3": 310.7
+  },
+  "ic_table": [
+    {
+      "strategy": "random",
+      "p": 0.05,
+      "mean_reach": 3.34,
+      "sd": 0.751,
+      "pct_of_network": 0.336
+    },
+    {
+      "strategy": "degree",
+      "p": 0.05,
+      "mean_reach": 10.53,
+      "sd": 2.845,
+      "pct_of_network": 1.058
+    },
+    {
+      "strategy": "pagerank",
+      "p": 0.05,
+      "mean_reach": 9.56,
+      "sd": 2.71,
+      "pct_of_network": 0.961
+    },
+    {
+      "strategy": "betweenness",
+      "p": 0.05,
+      "mean_reach": 9.158,
+      "sd": 2.655,
+      "pct_of_network": 0.92
+    },
+    {
+      "strategy": "community",
+      "p": 0.05,
+      "mean_reach": 9.677,
+      "sd": 2.889,
+      "pct_of_network": 0.973
+    },
+    {
+      "strategy": "random",
+      "p": 0.1,
+      "mean_reach": 4.38,
+      "sd": 2.697,
+      "pct_of_network": 0.44
+    },
+    {
+      "strategy": "degree",
+      "p": 0.1,
+      "mean_reach": 19.313,
+      "sd": 4.744,
+      "pct_of_network": 1.941
+    },
+    {
+      "strategy": "pagerank",
+      "p": 0.1,
+      "mean_reach": 17.186,
+      "sd": 4.475,
+      "pct_of_network": 1.727
+    },
+    {
+      "strategy": "betweenness",
+      "p": 0.1,
+      "mean_reach": 16.51,
+      "sd": 4.3,
+      "pct_of_network": 1.659
+    },
+    {
+      "strategy": "community",
+      "p": 0.1,
+      "mean_reach": 17.632,
+      "sd": 4.994,
+      "pct_of_network": 1.772
+    },
+    {
+      "strategy": "random",
+      "p": 0.2,
+      "mean_reach": 10.12,
+      "sd": 9.079,
+      "pct_of_network": 1.017
+    },
+    {
+      "strategy": "degree",
+      "p": 0.2,
+      "mean_reach": 43.536,
+      "sd": 10.971,
+      "pct_of_network": 4.376
+    },
+    {
+      "strategy": "pagerank",
+      "p": 0.2,
+      "mean_reach": 37.072,
+      "sd": 9.632,
+      "pct_of_network": 3.726
+    },
+    {
+      "strategy": "betweenness",
+      "p": 0.2,
+      "mean_reach": 36.022,
+      "sd": 9.538,
+      "pct_of_network": 3.62
+    },
+    {
+      "strategy": "community",
+      "p": 0.2,
+      "mean_reach": 40.11,
+      "sd": 10.754,
+      "pct_of_network": 4.031
+    },
+    {
+      "strategy": "random",
+      "p": 0.3,
+      "mean_reach": 19.83,
+      "sd": 21.153,
+      "pct_of_network": 1.993
+    },
+    {
+      "strategy": "degree",
+      "p": 0.3,
+      "mean_reach": 81.448,
+      "sd": 22.225,
+      "pct_of_network": 8.186
+    },
+    {
+      "strategy": "pagerank",
+      "p": 0.3,
+      "mean_reach": 69.314,
+      "sd": 20.189,
+      "pct_of_network": 6.966
+    },
+    {
+      "strategy": "betweenness",
+      "p": 0.3,
+      "mean_reach": 67.726,
+      "sd": 20.011,
+      "pct_of_network": 6.807
+    },
+    {
+      "strategy": "community",
+      "p": 0.3,
+      "mean_reach": 78.008,
+      "sd": 22.3,
+      "pct_of_network": 7.84
+    }
+  ],
+  "lt_tipping_point": {
+    "between_theta": [
+      0.1,
+      0.2
+    ],
+    "reach_from_to": [
+      870,
+      325
+    ]
+  },
+  "caveats": [
+    "Exposure is invisible. We observe ADOPTIONS (replies), never who merely saw a post - Chapter 5 slide 8. Every reach number is an adoption count, not an audience.",
+    "Boosts are only in the data when they surfaced in a hashtag timeline; Mastodon does not expose the boosters of a post without authentication. Our cascades are therefore REPLY cascades.",
+    "p and theta are not estimated from data; they are swept across a range, and the conclusion is only what holds across the range.",
+    "Order is not cause. A user posting after their contact did is not evidence that the contact caused it (homophily, Chapter 4)."
+  ]
+}

@@ -1,0 +1,11 @@
+user_a,user_b,adamic_adar,common_neighbours,jaccard,same_community
+u5076f90e,u2738530a,1.532,2,0.037,False
+uf4a1e493,u4c4d70c8,1.532,2,0.062,False
+u5076f90e,u20a6770e,1.468,2,0.031,False
+u4fcd2204,u26b7e199,1.443,1,0.015,False
+u4fcd2204,u2b46e193,1.443,1,0.015,False
+u8c1afa69,u7a6e1b12,1.443,1,0.029,False
+ub98e5c21,u71b62ef2,1.443,1,0.036,False
+ubd06e3f9,u71b62ef2,1.443,1,0.056,True
+ud7b943ce,u3cb86462,1.443,1,0.083,True
+u4c4d70c8,ueff9c697,1.443,1,0.077,True

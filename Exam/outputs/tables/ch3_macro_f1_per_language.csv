@@ -1,0 +1,8 @@
+model,de,en
+LR uni+bigrams,0.615,0.585
+"LR uni+bigrams, default stopwords",0.556,0.605
+LR unigrams,0.615,0.582
+Majority class,0.213,0.193
+RoBERTa (en),0.368,0.654
+VADER,0.803,0.806
+XLM-R (multi),0.335,0.571

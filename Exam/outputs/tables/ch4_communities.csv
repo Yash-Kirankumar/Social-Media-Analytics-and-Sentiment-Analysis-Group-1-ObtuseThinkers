@@ -1,0 +1,34 @@
+community,members,posts,suggested_name,top_hashtags,distinctive_words,pct_negative,pct_positive,neg_vs_corpus_pp,main_language,pct_main_language,pct_bot_posts
+4,81,696,#artificialintelligence,"#artificialintelligence, #ai, #steamdeck, #pcgaming, #datascience, #linux","https, source, artificialintelligence, link, news, chatgpt, intelligence, techcrunch",30.900,18.700,3.400,en,99.900,0.000
+1,65,205,#kunstlicheintelligenz · de-language,"#kunstlicheintelligenz, #wissenschaft, #journal, #kiupdate, #sprachverarbeitung, #wirtschaft","https, openai, heise, news, künstlicheintelligenz, chatgpt, eine, anthropic",29.800,5.600,2.300,de,78.800,1.000
+26,48,105,#ensloppification · critical,"#ensloppification, #freesoftware, #noslop, #ct, #dev, #floss","https, genai, slop, people, code, emacs, openbsd, heise",53.100,19.800,25.700,en,80.800,0.000
+19,43,99,#system · critical,"#system, #economy, #society, #meme, #consumer, #future","https, youtube, ufabafd, aislop, genai, people, ueff, tech",44.900,21.400,17.400,en,97.000,0.000
+14,41,54,#aislop · upbeat,"#aislop, #ai","congratulations, genai, doctor, wheeler, https, oxford, read, ever",13.700,70.600,-13.700,en,94.400,0.000
+6,41,539,#generativeai,"#generativeai, #tech, #retro, #techhistory, #software, #memorylane","https, generativeai, lockergnome, tech, hacks, openai, artificialintelligence, free",15.300,5.400,-12.200,en,100.000,0.000
+7,41,80,#aipsychosis · critical,"#aipsychosis, #nvidia, #aislop, #technology, #tech, #news","https, aislop, news, nvidia, technology, tech, aipsychosis, altman",51.400,13.500,23.900,en,96.200,0.000
+11,40,99,#ki · de-language,"#ki, #anthropic, #llm, #aislop, #ai","auch, nicht, ucba, werden, dass, aber, eine, wird",32.700,9.200,5.200,de,98.000,0.000
+30,37,115,#antiai · critical,"#antiai, #search, #noai, #seo, #aeo, #aislop","https, people, aislop, openai, chatgpt, search, genai, google",52.700,15.500,25.300,en,99.100,0.000
+32,36,84,#datenschutz · de-language,"#datenschutz, #datenleck, #dataleak, #starmind, #deepfakes, #deepfake","heise, https, artificialintelligence, online, auch, nicht, aber, oder",26.400,9.700,-1.100,de,75.600,0.000
+23,35,85,#cogsucker · critical,"#cogsucker, #sloperator, #badeconomy, #metrics, #corruption, #highered","https, aislop, cogsucker, google, openai, sloperator, tech, because",57.300,11.000,29.900,en,97.600,14.100
+20,35,80,#tescreal · critical,"#tescreal, #google, #aislop, #anthropic, #nvidia, #openai","https, people, years, because, cancer, anthropic, openai, aislop",59.000,19.200,31.500,en,97.500,0.000
+5,34,53,#retrocomputing · critical,"#retrocomputing, #ai","people, https, mastodon, know, same, knowledge, i've, tools",51.000,13.700,23.500,en,81.100,0.000
+3,34,50,#llm · critical,"#llm, #aislop, #ai","people, https, swedish, jobs, fraud, ubba, correct, books",48.900,17.800,21.400,en,94.000,0.000
+28,34,58,#gamedev · critical,"#gamedev, #genai, #ai","software, something, genai, slop, because, https, only, game",47.200,11.300,19.700,en,84.200,0.000
+21,32,73,#vibecode · critical,"#vibecode, #webdevelopment, #code, #games, #videogames, #coding","genai, code, https, uaec, cfcbaf, people, artificialintelligence, know",48.600,14.300,21.100,en,94.400,0.000
+24,31,81,#softwareengineering · critical,"#softwareengineering, #noai, #fuckai, #devops, #programming, #llm","code, people, https, agents, agent, days, before, check",43.600,16.700,16.100,en,98.800,0.000
+29,29,98,#aihorde,"#aihorde, #startup, #itsicherheit, #supergirlsaturday, #itsec, #stablediffusion","https, aiart, eine, aislop, nicht, startup, anthropic, prompt",35.800,13.700,8.300,en,76.500,9.200
+16,28,57,#medialiteracy · critical,"#medialiteracy, #genai, #aislop, #nvidia, #ai, #llm","https, genai, aislop, people, music, closing, systems, enron",62.500,8.900,35.000,en,100.000,0.000
+18,28,70,#noai · critical,"#noai, #llm, #ai","people, anti, blind, https, because, community, should, time",55.900,11.900,28.500,en,100.000,0.000
+0,26,57,#distributor · critical,"#distributor, #bookstodon, #writersofmastodon, #selfpublishing, #epubli, #book","https, slop, book, rights, sich, tech, apparently, distributor",49.100,15.800,21.700,en,78.900,0.000
+8,24,65,#slopwatch · critical,"#slopwatch, #slop, #aislop, #llm, #ai, #genai","proof, genai, https, people, slop, edef, think, pages",63.500,6.300,36.000,en,96.800,0.000
+17,23,62,https · upbeat · de-language,,"https, aber, eine, nicht, ucadc, dann, schon, ohne",24.600,29.800,-2.900,de,94.800,0.000
+27,22,46,#aislop · critical · de-language,"#aislop, #llm","nicht, eine, auch, https, dass, wenn, kann, sind",41.300,17.400,13.800,de,69.600,0.000
+31,21,41,#aislop · critical,"#aislop, #ai","https, read, only, claude, should, can't, aislop, links",61.000,14.600,33.500,en,97.600,0.000
+25,19,85,#sovereignbydesign · critical,"#sovereignbydesign, #socbiz, #peoplecentric, #communityship, #trust, #logic","people, time, https, want, genai, think, llms, good",51.800,14.100,24.300,en,100.000,0.000
+12,18,36,#ki · critical · de-language,"#ki, #aislop","gitlab, nicht, forgejo, sich, auch, noch, kann, wenn",68.800,6.200,41.300,de,56.200,0.000
+13,15,32,#genai,"#genai, #agenticai, #generativeai, #llms, #ai, #llm","genai, https, generativeai, human, test, code, review, such",29.200,8.300,1.700,en,100.000,0.000
+15,10,12,#openai · critical,"#openai, #ai","openai, https, apple, linux, linus, search, bots, gotten",50.000,8.300,22.500,en,100.000,0.000
+2,8,17,#bigtech · critical · nl-language,"#bigtech, #aislop, #ai","niet, water, wasmachine, mijn, maar, zijn, voor, gebruiken",100.000,0.000,72.500,nl,76.500,0.000
+10,7,22,#generativeki · critical,"#generativeki, #mathematik, #genai, #technology, #generativeai, #chatgpt","https, auch, eine, nicht, genai, mathematik, wenn, slop",40.900,9.100,13.500,en,54.500,0.000
+9,5,20,#chatgpt · de-language,"#chatgpt, #ai","mehr, chatgpt, einer, immer, nicht, deutlich, human, agency",26.300,21.100,-1.100,de,50.000,0.000
+22,4,5,surface · critical,,"surface, know, hate, worker, little, robot, wasn't, utility",100.000,0.000,72.500,en,100.000,0.000

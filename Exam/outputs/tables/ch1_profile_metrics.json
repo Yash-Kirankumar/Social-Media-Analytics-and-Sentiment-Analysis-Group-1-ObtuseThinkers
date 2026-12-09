@@ -1,0 +1,12 @@
+{
+  "n_posts": 15666,
+  "n_accounts": 3920,
+  "span_days": 29.99,
+  "median_text_len": 221.0,
+  "pct_in_language_scope": 76.9,
+  "duplicate_rows_normalised": 1266,
+  "duplicate_groups": 382,
+  "duplicate_groups_single_author": 278,
+  "pct_posts_from_bots": 23.5,
+  "top1pct_engagement_share": 49.5
+}

@@ -1,0 +1,21 @@
+user_id,community_name,in_degree,out_degree,betweenness,closeness,pagerank,cross_community_ties,is_bot,main_language,dominant_sentiment
+u7760b9ee,#aislop · upbeat,39,6,0.076,0.131,0.017,2,False,en,positive
+u4fcd2204,#artificialintelligence,75,15,0.479,0.209,0.016,7,False,en,neutral
+ua1805019,#aipsychosis · critical,32,1,0.079,0.159,0.014,1,False,en,negative
+u8073a2db,#aipsychosis · critical,1,1,0.000,0.137,0.012,0,False,en,positive
+u8c1afa69,#tescreal · critical,28,19,0.098,0.164,0.008,0,False,en,negative
+u5e6d228b,#kunstlicheintelligenz · de-language,58,0,0.224,0.164,0.006,3,False,de,neutral
+ud2c39193,,21,20,0.000,0.000,0.006,0,False,en,positive
+u63ab4cd6,#ki · de-language,80,14,0.076,0.135,0.006,1,False,de,neutral
+uc0f00ae8,,13,10,0.000,0.000,0.005,0,False,,
+u20a6770e,#artificialintelligence,44,30,0.345,0.195,0.005,5,False,en,negative
+ub793ed6a,,12,3,0.000,0.000,0.005,0,False,en,neutral
+uc43dc21f,#vibecode · critical,20,4,0.083,0.165,0.005,1,False,en,negative
+uaec633d6,#vibecode · critical,10,11,0.000,0.143,0.005,0,False,en,negative
+u7a6e1b12,#slopwatch · critical,24,18,0.046,0.149,0.005,1,False,en,negative
+u5076f90e,#llm · critical,36,1,0.112,0.163,0.004,5,False,en,neutral
+ufabafd10,#system · critical,20,4,0.036,0.143,0.004,1,False,en,positive
+ufb6fa384,#distributor · critical,9,2,0.023,0.129,0.004,1,False,en,positive
+u5712e045,,8,1,0.000,0.000,0.004,0,False,en,neutral
+u281725f8,,13,7,0.000,0.000,0.004,0,False,en,positive
+ubd6be5a0,,11,2,0.000,0.000,0.004,0,False,de,neutral

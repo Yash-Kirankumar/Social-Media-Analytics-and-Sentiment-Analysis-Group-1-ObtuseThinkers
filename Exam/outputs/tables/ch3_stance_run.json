@@ -1,0 +1,39 @@
+{
+  "accessed_utc": "2026-12-02T00:08:54.476694+00:00",
+  "model": "facebook/bart-large-mnli",
+  "route": "local zero-shot NLI (no data left the machine)",
+  "prompt_file_for_llm_route": "prompts/stance_prompt.txt",
+  "target": "generative AI",
+  "labels": [
+    "favour",
+    "against",
+    "none"
+  ],
+  "wording_chosen": "C · explicit",
+  "wording_templates": {
+    "A · plain": "The author is {} generative AI.",
+    "B · supports": "The author {} generative AI.",
+    "C · explicit": "This post is {}.",
+    "D · sentence": "{}",
+    "E · verb": "The author is {}."
+  },
+  "n_scored": 1200,
+  "seconds_full_run": 244.1,
+  "stance_distribution": {
+    "favour": 995,
+    "against": 170,
+    "none": 35
+  },
+  "against_share_spread_across_wordings_pp": 22.800000000000004,
+  "mean_kappa_between_wordings": 0.433,
+  "camp_separation_pp": 11.3,
+  "reliable": false,
+  "verdict": "NOT USABLE as stance - reported as a negative result; stance is excluded from the Chapter 4 node attributes",
+  "wordings_tested": {
+    "A · plain": "The author is {} generative AI.",
+    "B · supports": "The author {} generative AI.",
+    "C · explicit": "This post is {}.",
+    "D · sentence": "{}",
+    "E · verb": "The author is {}."
+  }
+}

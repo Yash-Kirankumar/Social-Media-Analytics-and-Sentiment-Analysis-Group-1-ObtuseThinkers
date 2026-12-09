@@ -1,0 +1,7 @@
+annotator_a,annotator_b,cohens_kappa,observed_agreement,same_family
+vader,afinn,0.669,0.779,True
+roberta,xlmr,0.534,0.757,True
+afinn,xlmr,0.262,0.514,False
+afinn,roberta,0.240,0.501,False
+vader,xlmr,0.237,0.470,False
+vader,roberta,0.222,0.459,False

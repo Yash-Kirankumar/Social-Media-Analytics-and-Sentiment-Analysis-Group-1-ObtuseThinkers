@@ -1,0 +1,142 @@
+{
+  "raw_records": 15666,
+  "unique_posts": 15666,
+  "replies": 3018,
+  "boost_events": 0,
+  "accounts": 3920,
+  "bot_flagged_accounts": 231,
+  "edge_events": 3605,
+  "weighted_edges": 2710,
+  "reply_edges": 1943,
+  "mention_edges": 767,
+  "self_replies_removed": 470,
+  "self_mentions_removed": 18,
+  "replies_with_parent_outside_sample": 334,
+  "time_range_utc": [
+    "2026-11-01 22:38:49+00:00",
+    "2026-12-01 22:27:11+00:00"
+  ],
+  "languages": [
+    [
+      "en",
+      10672
+    ],
+    [
+      "de",
+      1379
+    ],
+    [
+      "ja",
+      1295
+    ],
+    [
+      "fr",
+      467
+    ],
+    [
+      "ru",
+      265
+    ],
+    [
+      "unknown",
+      256
+    ],
+    [
+      "it",
+      247
+    ],
+    [
+      "es",
+      238
+    ],
+    [
+      "pt",
+      153
+    ],
+    [
+      "zh-CN",
+      88
+    ],
+    [
+      "sv",
+      85
+    ],
+    [
+      "nl",
+      75
+    ]
+  ],
+  "analysis_window_days": 30,
+  "per_tag_coverage": [
+    {
+      "hashtag": "aiart",
+      "posts_in_window": 1648,
+      "oldest_post_utc": "2026-11-01 23:36",
+      "days_reached_back": 30.0,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "aislop",
+      "posts_in_window": 639,
+      "oldest_post_utc": "2026-11-01 23:30",
+      "days_reached_back": 30.0,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "chatgpt",
+      "posts_in_window": 1481,
+      "oldest_post_utc": "2026-11-01 22:55",
+      "days_reached_back": 30.0,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "generativeai",
+      "posts_in_window": 781,
+      "oldest_post_utc": "2026-11-01 22:59",
+      "days_reached_back": 30.0,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "genai",
+      "posts_in_window": 592,
+      "oldest_post_utc": "2026-11-01 23:50",
+      "days_reached_back": 29.9,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "machinelearning",
+      "posts_in_window": 1547,
+      "oldest_post_utc": "2026-11-02 00:10",
+      "days_reached_back": 29.9,
+      "coverage": "complete"
+    },
+    {
+      "hashtag": "openai",
+      "posts_in_window": 1412,
+      "oldest_post_utc": "2026-11-02 11:32",
+      "days_reached_back": 29.5,
+      "coverage": "truncated (paging budget reached)"
+    },
+    {
+      "hashtag": "artificialintelligence",
+      "posts_in_window": 1625,
+      "oldest_post_utc": "2026-11-20 16:57",
+      "days_reached_back": 11.2,
+      "coverage": "truncated (paging budget reached)"
+    },
+    {
+      "hashtag": "llm",
+      "posts_in_window": 1611,
+      "oldest_post_utc": "2026-11-20 20:34",
+      "days_reached_back": 11.1,
+      "coverage": "truncated (paging budget reached)"
+    },
+    {
+      "hashtag": "ai",
+      "posts_in_window": 1780,
+      "oldest_post_utc": "2026-11-29 20:17",
+      "days_reached_back": 2.1,
+      "coverage": "truncated (paging budget reached)"
+    }
+  ]
+}

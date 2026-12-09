@@ -1,0 +1,5 @@
+column,n_missing,pct,interpretation
+parent_user_id,12685,81.000,by design - the post is not a reply
+parent_post_id,12648,80.700,by design - the post is not a reply
+card_domain,8512,54.300,by design - the post contains no link preview
+language,256,1.600,real gap - Mastodon could not detect a language

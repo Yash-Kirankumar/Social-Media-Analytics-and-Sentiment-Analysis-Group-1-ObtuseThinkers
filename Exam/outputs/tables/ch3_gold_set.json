@@ -1,0 +1,25 @@
+{
+  "n_gold": 250,
+  "sampling": "simple random, seed 42",
+  "mode_configured": "auto",
+  "languages": {
+    "en": 218,
+    "de": 32
+  },
+  "draft_sentiment_distribution": {
+    "neutral": 104,
+    "negative": 78,
+    "positive": 68
+  },
+  "draft_voters": [
+    "vader",
+    "afinn",
+    "roberta",
+    "xlmr"
+  ],
+  "draft_unanimous": 81,
+  "draft_no_majority": 25,
+  "sheet_annotator_a": "data/processed/gold_annotation_sheet.csv",
+  "sheet_annotator_b": "data/processed/gold_sheet_annotator_b.csv",
+  "labelling_guide": "docs/labelling_guide.md"
+}

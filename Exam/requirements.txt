@@ -1,0 +1,27 @@
+# Social Media Analytics & Sentiment Analysis - group exam project
+# Pinned to the versions used for the results in the report (see REPRODUCIBILITY in EXPLANATION.md)
+pandas==2.2.3
+numpy==2.1.3
+pyarrow==18.1.0
+scikit-learn==1.5.2
+scipy==1.14.1
+matplotlib==3.9.2
+networkx==3.4.2
+vaderSentiment==3.3.2
+emoji==2.14.0
+ftfy==6.3.1
+beautifulsoup4==4.12.3
+lxml==5.3.0
+PyYAML==6.0.2
+tqdm==4.67.1
+requests==2.32.3
+transformers==4.46.3
+torch==2.5.1
+reportlab==4.2.5
+python-pptx==1.0.2
+tabulate==0.9.0
+
+pillow==13.0.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+afinn==0.1

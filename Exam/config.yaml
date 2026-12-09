@@ -1,0 +1,108 @@
+# =============================================================================
+#  Social Media Analytics & Sentiment Analysis - Group Exam Project
+#  Central configuration. EVERY analytical decision that could change a number
+#  lives here, so the whole study can be re-run and audited from one file.
+#  (Chapter 2: "Save all columns + the settings in config.yaml")
+# =============================================================================
+
+project:
+  name: "Generative AI on Mastodon"
+  seed: 42                      # one global seed -> reproducible numbers & figures
+
+# ---------------------------------------------------------------- Chapter 1 --
+collection:
+  platform: "Mastodon"
+  instance: "https://mastodon.social"
+  # Mastodon is a public, open-source, AGPL-licensed network. The REST endpoints
+  # below are public, documented and need no authentication:
+  #   /api/v1/timelines/tag/:tag   public posts carrying a hashtag
+  #   /api/v1/statuses/:id/context the reply tree of a public post
+  # Only posts with visibility == "public" are stored (see ethics).
+  user_agent: "SRH-SMA-coursework/1.0 (student coursework; non-commercial research)"
+  tags:                         # the generative-AI debate, both camps on purpose
+    - ai
+    - artificialintelligence
+    - generativeai
+    - genai
+    - chatgpt
+    - llm
+    - openai
+    - aiart
+    - aislop
+    - machinelearning
+  pages_per_tag: 45             # 40 statuses per page
+  max_context_calls: 900        # budget for expanding reply threads
+  sleep_seconds: 0.7            # politeness; Mastodon allows 300 req / 5 min
+  # Chapter 5, data mistake #3: "different collection windows -> use the same
+  # time window for all". Paging stops after pages_per_tag, so a busy hashtag
+  # (#ai: ~850 posts/day) reaches back two days while a quiet one (#aiart)
+  # reaches back years. We therefore DECLARE one analysis window and clip to it.
+  # s03 prints a per-tag coverage table so the remaining imbalance is visible
+  # rather than hidden.
+  analysis_window_days: 30
+
+ethics:
+  public_only: true             # drop anything not visibility == "public"
+  drop_sensitive_flagged: true  # drop posts the author marked "sensitive"
+  pseudonym_prefix: "u"         # accounts become u0001, u0002, ...
+  salt_file: "data/.pseudonym_salt"   # never committed; keeps the mapping private
+  store_display_names: false
+  store_avatars: false
+
+# ---------------------------------------------------------------- Chapter 2 --
+preprocessing:
+  min_chars: 15                 # drop near-empty posts (pure link / pure hashtag)
+  drop_bot_accounts: false      # keep them, but FLAG them (we report both ways)
+  language_scope: ["en", "de"]  # declared BEFORE cleaning (Ch.2 rule)
+  dedup_on: "text_classical"    # deduplicate before splitting -> no leakage
+  elongation_max_repeat: 2      # "sooo" -> "soo"
+
+baselines:
+  test_size: 0.2
+  tfidf_min_df: 2
+  tfidf_ngrams: [1, 2]
+  logreg_max_iter: 1000
+  class_weight: "balanced"
+
+# ---------------------------------------------------------------- Chapter 3 --
+models:
+  sentiment_en: "cardiffnlp/twitter-roberta-base-sentiment-latest"
+  sentiment_multi: "cardiffnlp/twitter-xlm-roberta-base-sentiment"
+  emotion_en: "j-hartmann/emotion-english-distilroberta-base"
+  zero_shot: "facebook/bart-large-mnli"
+  batch_size: 32
+  max_length: 128
+
+stance:
+  target: "generative AI"
+  labels: ["favour", "against", "none"]
+  # The hypothesis wording is a RESULT, not a detail: Chapter 3 shows that three
+  # wordings give three answers. All three are tested in s07; this is the winner.
+  hypothesis_template: "The author is {} generative AI."
+  candidate_labels: ["in favour of", "against", "neutral about"]
+  n_zero_shot_sample: 1200      # zero-shot is slow -> documented sample, not all
+
+gold:
+  n_posts: 250                  # human-labelled gold set (test set for every model)
+  sheet: "data/processed/gold_annotation_sheet.csv"
+  # "auto"  = use the model-assisted draft labels shipped with the repo
+  # "human" = use annotator_a / annotator_b once the group has filled them in
+  mode: "auto"
+
+# ---------------------------------------------------------------- Chapter 4 --
+network:
+  edge_types: ["reply", "mention"]
+  directed: true
+  weighted: true
+  min_edge_weight: 1            # we report the effect of raising this to 2
+  louvain_resolutions: [0.5, 1.0, 1.5]
+  louvain_resolution_main: 1.0
+  giant_component_only: true    # for diameter / closeness (reported as such)
+
+# ---------------------------------------------------------------- Chapter 5 --
+diffusion:
+  ic_probabilities: [0.05, 0.10, 0.20, 0.30]
+  lt_thresholds: [0.1, 0.2, 0.3, 0.4, 0.5]
+  n_runs: 2000                  # simulations are random -> mean AND spread
+  n_seeds: 3                    # k = 3 seed users per strategy
+  strategies: ["random", "degree", "pagerank", "community"]

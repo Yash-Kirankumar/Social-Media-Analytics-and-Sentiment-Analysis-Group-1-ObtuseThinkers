@@ -1,0 +1,49 @@
+{
+  "accessed_utc": "2026-12-02T00:00:07.804085+00:00",
+  "device": "mps",
+  "n_posts": 11542,
+  "models": {
+    "sentiment_en": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_multi": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+    "emotion_en": "j-hartmann/emotion-english-distilroberta-base"
+  },
+  "runtime_seconds": {
+    "vader": 1.1,
+    "roberta_en": 161.3,
+    "xlmr_multi": 210.0,
+    "emotion": 98.0
+  },
+  "seconds_per_1000_posts": {
+    "vader": 0.1,
+    "roberta_en": 14.0,
+    "xlmr_multi": 18.2,
+    "emotion": 8.5
+  },
+  "label_distribution": {
+    "vader": {
+      "positive": 4810,
+      "negative": 3445,
+      "neutral": 3287
+    },
+    "roberta_en": {
+      "neutral": 7889,
+      "negative": 2075,
+      "positive": 1578
+    },
+    "xlmr_multi": {
+      "neutral": 6970,
+      "negative": 3169,
+      "positive": 1403
+    },
+    "emotion": {
+      "fear": 6866,
+      "neutral": 1718,
+      "anger": 985,
+      "joy": 762,
+      "surprise": 610,
+      "sadness": 561,
+      "disgust": 40
+    }
+  },
+  "roberta_xlmr_agreement": 0.757
+}
